@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="QR Forge: Browser-based QR code designer. No account, no backend, no build step" width="100%"></p>
+
 # QR Forge
 
 **Create. Customise. Connect.**
@@ -110,6 +112,9 @@ The test pages load jsQR, ZXing and pdf.js from CDNs; none are app dependencies.
 
 Hosted on Cloudflare Workers (static assets) at `qr-forge.thebooleanjulian.dev`. [wrangler.jsonc](wrangler.jsonc) serves the repo root; [.assetsignore](.assetsignore) keeps non-site files (tests, README, config) out of the upload. Deploy with `npx wrangler deploy`. To roll back the custom domain, remove `routes` and redeploy.
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 MIT — see [LICENSE](LICENSE).
+<!-- tbj:license:end -->
+
