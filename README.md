@@ -53,6 +53,12 @@ Upload a CSV, choose the destination column (and an optional name column), see e
 ### Print
 Lay out the current design at true size and export a vector PDF. Layouts: business card, A4 flyer, sticker, product label, table display, poster, or custom page size. Set margin, QR size and position, headline and supporting text with positions, and repeat the layout across × down on one page.
 
+## Screenshots
+
+![QR Forge editor: design controls on the left, a framed SCAN ME code in the preview and a Valid scan check below it](docs/screenshots/editor.png)
+
+![QR Forge print view: the same code laid out on a 90 by 55 mm business card](docs/screenshots/print.png)
+
 ## Usage
 
 Use the live site, open `index.html` in a browser, or serve the folder with any static host.
