@@ -10,3 +10,7 @@ node_modules
 tests
 docs
 .claude
+
+# Local secrets must never be served
+.env*
+.dev.vars*

@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="QR Forge: Browser-based QR code designer. No account, no backend, no build step" width="100%"></p>
+
 # QR Forge
 
 **Create. Customise. Connect.**
@@ -50,6 +52,12 @@ Upload a CSV, choose the destination column (and an optional name column), see e
 
 ### Print
 Lay out the current design at true size and export a vector PDF. Layouts: business card, A4 flyer, sticker, product label, table display, poster, or custom page size. Set margin, QR size and position, headline and supporting text with positions, and repeat the layout across × down on one page.
+
+## Screenshots
+
+![QR Forge editor: design controls on the left, a framed SCAN ME code in the preview and a Valid scan check below it](docs/screenshots/editor.png)
+
+![QR Forge print view: the same code laid out on a 90 by 55 mm business card](docs/screenshots/print.png)
 
 ## Usage
 
@@ -110,6 +118,9 @@ The test pages load jsQR, ZXing and pdf.js from CDNs; none are app dependencies.
 
 Hosted on Cloudflare Workers (static assets) at `qr-forge.thebooleanjulian.dev`. [wrangler.jsonc](wrangler.jsonc) serves the repo root; [.assetsignore](.assetsignore) keeps non-site files (tests, README, config) out of the upload. Deploy with `npx wrangler deploy`. To roll back the custom domain, remove `routes` and redeploy.
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 MIT — see [LICENSE](LICENSE).
+<!-- tbj:license:end -->
+
